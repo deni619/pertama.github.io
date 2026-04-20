@@ -1,0 +1,22 @@
+body {
+  background: url();
+  width: 100px;
+  height: 200vh;
+  font-family: sans-serif;
+}
+
+.pendaftaran {
+  width: 200px;
+  height: 800px;
+  margin: auto;
+  border-radius: 3px;
+}
+
+h1 {
+  text-align: center;
+}
+
+h4 {
+  text-align: center;
+  padding-top: 15px;
+}
